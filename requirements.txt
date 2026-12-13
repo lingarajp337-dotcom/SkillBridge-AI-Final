@@ -1,4 +1,5 @@
-# ==========================================
-# SKILLBRIDGE AI - FINAL PROJECT
-# AI-Powered Career Guidance Platform
-# ==========================================
+streamlit
+pandas
+scikit-learn
+pypdf
+reportlab
