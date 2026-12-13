@@ -1,0 +1,4 @@
+# ==========================================
+# SKILLBRIDGE AI - FINAL PROJECT
+# AI-Powered Career Guidance Platform
+# ==========================================
